@@ -1,0 +1,34 @@
+{
+    "patient_name": "Ramesh Kumar",
+    "doctor_name": "Dr. Rahul Sharma",
+    "hospital_or_clinic": "",
+    "date": "20/05/2024",
+    "diagnosis": "Acute Viral Fever",
+    "medicines": [
+        "Paracetamol 650 mg",
+        "Azithromycin 500 mg",
+        "Levocetirizine 5 mg",
+        "Vitamin C 500 mg"
+    ],
+    "dosage": [
+        "1 tab TDS",
+        "1 tab OD",
+        "1 tab OD",
+        "1 tab OD"
+    ],
+    "duration": [
+        "5 days",
+        "3 days",
+        "5 days",
+        "10 days"
+    ],
+    "instructions": [
+        "Take Paracetamol after food",
+        "Take Azithromycin after food",
+        "Take Levocetirizine at night",
+        "Take Vitamin C after food",
+        "Plenty of fluids",
+        "Take rest and avoid heavy work"
+    ],
+    "follow_up_required": ""
+}
